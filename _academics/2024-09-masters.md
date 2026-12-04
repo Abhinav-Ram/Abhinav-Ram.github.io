@@ -18,7 +18,13 @@ During my Bachelor's Program, I have been exposed to an Introduction in **Artifi
 
 ## Projects
 ### Master's Thesis
-I researched the development of a pipeline to transform heterogeneous EHR data into canonical knowledge-graph representations. A major part of my work involved profiling EHR tables, identifying suitable representations, comparing methodological approaches, and evaluating their performance on high-quality, de-identified, public medical datasets. I contributed to a unified, standard-agnostic framework for health data harmonization and knowledge graph construction. Here is my Thesis Report: [Thesis Report]({{ site.url }}{{ site.baseurl }}/files/Projects/MastersThesis.pdf)
+I did my Master's thesis at KTH, where I researched the development of a pipeline to transform EHR tables into canonical knowledge graph representations. The pipeline was meant as one component of a wider, standard-agnostic framework that links siloed clinical sources into a unified graph representation and reduces the semantic interoperability problems between different healthcare standards. Unlike traditional approaches that rely on predefined schemas or rigid standardisation, the pipeline infers structure from the data itself. It works in three stages: profiling the EHR tables, classifying them into entities and events, and decomposing mixed tables to obtain the resulting entities and relationships. At each stage, I benchmarked traditional structural methods against more advanced semantic methods like LLMs, experimenting with different input representations and prompting strategies, and chose each method by how well it fit the stage rather than its novelty. I evaluated the design on high-quality, de-identified, public medical datasets. The experience sparked a deeper interest in graph-based representations of real-world data and how they handle reliability and uncertainty. My takeaways were as follows:
+
+- Input representation plays a significant role, as it directly influences how well the model aligns with the task's goal.
+- Interpreting the results matters as much as the scores themselves, because it changes which conclusions the comparison supports.
+- Systematically comparing LLM and non-LLM approaches emphasised the importance of evaluating whether an LLM-based approach is appropriate, rather than defaulting to it.
+
+Here is my Thesis Report: [Thesis Report]({{ site.url }}{{ site.baseurl }}/files/Projects/MastersThesis.pdf)
 
 ### Course Projects
 - Developed a scalable uncertainty-aware inference pipeline to obtain the posterior distribution of the diffusion tensor and baseline MRI signal for a single voxel, where I worked with real-world MRI data and compared multiple Bayesian inference methods: Metropolis-Hastings, Importance Sampling, Variational Inference, and the Laplace approximation. [Report]({{ site.url }}{{ site.baseurl }}/files/Projects/APML_Project_Report.pdf)
