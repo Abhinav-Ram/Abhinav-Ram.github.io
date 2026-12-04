@@ -31,7 +31,7 @@ author:
   employer         : "Uppsala University"
   uri              : # URL
   email            : "abhinavram2002@gmail.com"
-  phone            : "+46 73 493 55 74"  
+  phone            : "+46 73 493 55 74 / +91 77086 98781"
 
   # Academic websites
   academia         : # URL
@@ -53,6 +53,7 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "Abhinav-Ram"
+  github_uni       : "Abhinav-Ramalingam"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -67,7 +68,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "abhinav-ram-b12624250"
+  linkedin         : "abhinavramalingam"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
