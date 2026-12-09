@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# Admin for https://abhinav-ram.github.io/admin/ (Sveltia CMS)
+
+backend:
+  name: github
+  repo: Abhinav-Ram/Abhinav-Ram.github.io
+  branch: main
+  # Login service (Cloudflare Worker): github.com/Abhinav-Ram/sveltia-cms-auth
+  base_url: https://sveltia-cms-auth.abhinavram2002-c9c.workers.dev
+
+# Drafts: every change is saved as a draft first, and only goes live when you click Publish.
+publish_mode: editorial_workflow
+
+site_url: https://abhinav-ram.github.io
+
+# Images uploaded from the editor are saved in /images.
+media_folder: images
+public_folder: /images
+
+output:
+  omit_empty_optional_fields: true
+
+collections:
+  - name: posts
+    label: Blog Posts
+    label_singular: Blog Post
+    folder: _posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, type: date }
+      - { name: excerpt, label: Excerpt (shown in the blog list), widget: text, required: false }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: body, label: Body, widget: markdown, modes: [rich_text, raw] }
+
+  - name: academics
+    label: Academia
+    label_singular: Academia entry
+    folder: _academics
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: collection, widget: hidden, default: academics }
+      - { name: organisation, label: Organisation, widget: string }
+      - { name: designation, label: Degree, widget: string }
+      - { name: field, label: Field, widget: string }
+      - { name: start_date, label: Start (MM/YYYY), widget: string }
+      - { name: end_date, label: End (MM/YYYY), widget: string }
+      - { name: body, label: Body, widget: markdown, modes: [raw, rich_text], required: false }
+
+  - name: industry
+    label: Industry
+    label_singular: Industry entry
+    folder: _industry
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    fields:
+      - { name: title, label: Role, widget: string }
+      - { name: collection, widget: hidden, default: industry }
+      - { name: organisation, label: Organisation, widget: string }
+      - { name: location, label: Location, widget: string }
+      - { name: designation, label: Designation, widget: string, required: false }
+      - { name: type, label: Type (e.g. Internship), widget: string, required: false }
+      - { name: start_date, label: Start (MM/YYYY), widget: string }
+      - { name: end_date, label: End (MM/YYYY), widget: string }
+      - { name: body, label: Body, widget: markdown, modes: [raw, rich_text], required: false }
+
+  - name: pages
+    label: Pages
+    files:
+      - name: about
+        label: About (home page)
+        file: _pages/about.md
+        fields:
+          - { name: permalink, widget: hidden, default: / }
+          - { name: title, label: Title, widget: string }
+          - { name: author_profile, widget: hidden, default: true }
+          - { name: redirect_from, widget: hidden, default: [/about/, /about.html] }
+          - { name: body, label: Body, widget: markdown, modes: [raw, rich_text] }
+      - name: fun_corner
+        label: Fun Corner
+        file: _pages/fun-corner.md
+        fields:
+          - { name: layout, widget: hidden, default: archive }
+          - { name: permalink, widget: hidden, default: /fun-corner/ }
+          - { name: title, label: Title, widget: string }
+          - { name: author_profile, widget: hidden, default: true }
+          - { name: body, label: Body, widget: markdown, modes: [raw, rich_text] }
