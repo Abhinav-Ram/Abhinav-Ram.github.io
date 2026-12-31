@@ -26,3 +26,5 @@ As a hobby, I like to play computer games as well (Common hobby, I know)... that
 - [Uno Terminal](https://github.com/Abhinav-Ram/uno-card-game) as the name suggests, is a terminal version of the classic UNO game.
 
 - [UKK Memory Game](https://abhinav-ram.github.io/ukk-memory-game/) is a small Match-the-Tiles based game themed around dishes in my "Uppu Konjam Kammi" page mentioned above.
+
+- [Image Tracer](https://abhinav-ram.github.io/image-tracer/) is a custom paint-like application, where you upload an image, and the system places a kind of virtual transparent sheet on top of it where you can trace the image and add your own colors and designs.
