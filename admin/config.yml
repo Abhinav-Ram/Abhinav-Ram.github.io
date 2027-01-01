@@ -89,3 +89,12 @@ collections:
           - { name: title, label: Title, widget: string }
           - { name: author_profile, widget: hidden, default: true }
           - { name: body, label: Body, widget: markdown, modes: [raw, rich_text] }
+      - name: games
+        label: Games
+        file: _pages/games.md
+        fields:
+          - { name: layout, widget: hidden, default: archive }
+          - { name: permalink, widget: hidden, default: /games/ }
+          - { name: title, label: Title, widget: string }
+          - { name: author_profile, widget: hidden, default: true }
+          - { name: body, label: Body, widget: markdown, modes: [raw, rich_text] }
