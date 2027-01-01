@@ -23,6 +23,6 @@ These are the games and playful little apps I created. A lot of these are vibe c
 
 - [UKK Memory Game](https://abhinav-ram.github.io/ukk-memory-game/) is a small Match-the-Tiles based game themed around dishes in my culinary page, [Uppu Konjam Kammi](https://instagram.com/uppukonjamkammi).
 
-- [Frontline Duel](https://github.com/Abhinav-Ram/FrontlineDuel) is a gritty two-player local multiplayer shooter with a battle/duel theme. It is made to be setup and played locally by 2-players. Try different weapons and gamemodes!
+- [Frontline Duel](https://abhinav-ram.github.io/FrontlineDuel/) is a gritty two-player local multiplayer shooter with a battle/duel theme. It is made to be played locally by 2 players. Try different weapons and gamemodes!
 
 - [Uno Terminal](https://github.com/Abhinav-Ram/uno-card-game) as the name suggests, is a terminal version of the classic UNO game.
