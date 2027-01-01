@@ -17,6 +17,8 @@ These are the games and playful little apps I created. A lot of these are vibe c
 
 - [Kaasu, Panam, Dhuddu, Money Money!](https://abhinav-ram.github.io/Kaasu-Panam-Dhuddu-Money-Money/) is a Tamil Nadu themed digital monopoly game made to be played by multiple players on the same computer. It is specifically designed to feel almost like real monopoly with payments, dice moves, and the board design. So the game moves explicitly slow but with an authentic experience.
 
+- [As You Sow, So Shall You Reap](https://abhinav-ram.github.io/AYSSSYR/) is a two-player browser game based on Pallanguzhi, the traditional South Indian seed-sowing game, with a public bank twist.
+
 - [Image Tracer](https://abhinav-ram.github.io/image-tracer/) is a custom paint-like application, where you upload an image, and the system places a kind of virtual transparent sheet on top of it where you can trace the image and add your own colors and designs.
 
 - [UKK Memory Game](https://abhinav-ram.github.io/ukk-memory-game/) is a small Match-the-Tiles based game themed around dishes in my culinary page, [Uppu Konjam Kammi](https://instagram.com/uppukonjamkammi).
