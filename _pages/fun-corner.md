@@ -16,4 +16,4 @@ Part of the reason I took computer science is that it can be inherently interdis
 
 - Speaking of rabbit holes, sometimes I like to note down interesting facts I find in [this Google Doc](https://docs.google.com/document/d/1c_UrRJPGTgSGRqMEDmcr-HKMITVgkk2sTXSJ48tPWns). I named it 'Pickles,' where each pickle is like a fun fact. There are pickles in both English and Tamizh.
 
-- I wasn't really speaking of games, but as a hobby, I like to play computer games as well (Common hobby, I know)... that I created myself. A lot of these are vibe coded though, but the ideas and creativity are all mine. [Check it out!]({{ base_path }}/games/)
+- I wasn't really speaking of games, but as a hobby, I like to play computer games as well (Common hobby, I know)... that I created myself. [Check it out!]({{ base_path }}/games/)
